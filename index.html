@@ -45,6 +45,7 @@
       "Platform Engineering", "Kubernetes", "Tekton", "CI/CD", "AKS", "Azure",
       "Full-Stack Development", "Next.js", "FastAPI", "Python", "Java",
       "Tekton Results", "Helm", "RBAC", "PostgreSQL", "Supabase", "GCP",
+      "Windmill", "DevOps Automation", "Disaster Recovery",
       "Event-Driven Architecture", "Root Cause Analysis Automation",
       "Hidden Markov Models", "Quantitative Finance"
     ],
@@ -52,6 +53,27 @@
       "https://github.com/Kushank24",
       "https://www.researchgate.net/publication/351869777_Stock_Price_Prediction_using_Hidden_Markov_Models_and_understanding_the_nature_of_underlying_Hidden_States"
     ]
+  }
+  </script>
+
+  <!-- Structured Data — WebSite / ProfilePage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://kushank24.github.io/",
+    "name": "Kushank Maheshwari — Senior Software Engineer",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@type": "WebSite",
+      "url": "https://kushank24.github.io/",
+      "name": "Kushank Maheshwari",
+      "description": "Portfolio of Kushank Maheshwari, Senior Software Engineer at Tekion — Platform Engineering, Cloud-Native CI/CD, DevOps Automation & Full-Stack projects."
+    },
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Kushank Maheshwari"
+    }
   }
   </script>
 
@@ -203,9 +225,10 @@
             <ul class="tl-bullets">
               <li><strong>Cloud-Native CI/CD Migration:</strong> Architected a scalable CI platform leveraging Tekton on Amazon EKS, eliminating legacy Jenkins upgrade bottlenecks and standardising deployment pipelines to cloud-native architecture.</li>
               <li><strong>Infrastructure Automation:</strong> Developed standardised infrastructure and platform blueprints using Facets to enable automated scaling and rapid environment replication, significantly reducing provisioning delays.</li>
+              <li><strong>DevOps Workflow Orchestration:</strong> Rolled out Windmill to burn down the growing DevOps backlog — standardised Helm updates, GitHub repo/branch automations, service restarts &amp; asset uploads, tied to Jira for one-click execution, and made the environment DR-ready for disaster-recovery script onboarding.</li>
             </ul>
             <div class="tl-stack">
-              <span>Tekton</span><span>Jenkins</span><span>AWS</span><span>Kubernetes</span><span>Facets</span>
+              <span>Tekton</span><span>Jenkins</span><span>AWS</span><span>Kubernetes</span><span>Facets</span><span>Windmill</span>
             </div>
           </div>
         </div>
@@ -278,10 +301,9 @@
             </p>
             <ul class="bento-list">
               <li>Inventory, BOQ, purchase &amp; work order management across 15+ modules</li>
-              <li>Custom analytics dashboard for production cost tracking, sales trends &amp; margin analysis</li>
-              <li>Automated daily email digest flagging open quotations older than 15 days — prevents stale offers from slipping through</li>
-              <li>Scheduled account summary emails covering open work orders, pending payments, and recent dispatch activity</li>
-              <li>Role-based access control with Supabase Auth — separate views for floor, sales, and management</li>
+              <li>Custom analytics dashboard for production cost, sales trends &amp; margin analysis</li>
+              <li>Automated digests for stale quotations, open work orders &amp; pending payments</li>
+              <li>Role-based access with Supabase Auth — separate views for floor, sales &amp; management</li>
               <li>Next.js rewrite of the original Streamlit prototype — reduced load time by over 60%</li>
             </ul>
             <div class="bento-stack">
@@ -289,6 +311,26 @@
             </div>
           </div>
           <div class="bento-visual erp-visual">
+            <div class="arch-diagram">
+              <div class="arch-scenario">
+                <div class="arch-scenario-label bad">Before — Excel Sheets</div>
+                <div class="arch-flow">
+                  <span class="arch-node users">Floor / Sales / Mgmt</span>
+                  <span class="arch-arrow overload">→ scattered →</span>
+                  <span class="arch-node danger">Disconnected Sheets ⚠</span>
+                </div>
+              </div>
+              <div class="arch-scenario">
+                <div class="arch-scenario-label good">After — ERP Platform</div>
+                <div class="arch-flow">
+                  <span class="arch-node users">Floor / Sales / Mgmt</span>
+                  <span class="arch-arrow">→</span>
+                  <span class="arch-node service">ERP Platform</span>
+                  <span class="arch-arrow">→</span>
+                  <span class="arch-node safe">360° Real-Time View</span>
+                </div>
+              </div>
+            </div>
             <div class="module-grid">
               <div class="mod">Inventory</div>
               <div class="mod">BOQ</div>
@@ -303,7 +345,7 @@
               <div class="mod">Analytics</div>
               <div class="mod">Settings</div>
             </div>
-            <p class="visual-note">15+ modules across the manufacturing lifecycle</p>
+            <p class="visual-note">From scattered Excel sheets to 360° real-time, data-driven decisions</p>
           </div>
         </div>
 
@@ -359,6 +401,53 @@
               </div>
             </div>
             <p class="visual-note">Control plane load decoupled from user concurrency</p>
+          </div>
+        </div>
+
+        <!-- Windmill DevOps Automation -->
+        <div class="bento-card fade-up">
+          <div class="bento-body">
+            <div class="bento-tags">
+              <span class="btag orange">Platform Eng</span>
+              <span class="btag blue">DevOps · Tekion</span>
+            </div>
+            <h3 class="bento-title">Windmill <em>DevOps Automation</em></h3>
+            <p class="bento-desc">
+              Rolled out Windmill as the internal workflow orchestrator to burn down a growing DevOps backlog — codifying best practices for the team's most repetitive operational work and wiring it directly into Jira for one-click, auditable execution.
+            </p>
+            <ul class="bento-list">
+              <li>Authored standardised Windmill scripts/flows for Helm service config &amp; version updates across environments</li>
+              <li>GitHub automations — repo creation, branch renames &amp; other repetitive Git ops turned into reusable, parameterised flows</li>
+              <li>One-click service restarts and asset uploads, replacing manual runbook steps with versioned, reviewable scripts</li>
+              <li>Jira-triggered execution — tickets map directly to Windmill flows, so an approved ticket runs the automation with no manual handoff</li>
+              <li>Made the environment DR-ready, building out the onboarding path for disaster-recovery scripts to run through the same orchestrator</li>
+            </ul>
+            <div class="bento-stack">
+              <code>Windmill</code><code>Helm</code><code>GitHub</code><code>Jira</code><code>Kubernetes</code><code>Disaster Recovery</code>
+            </div>
+          </div>
+          <div class="bento-visual">
+            <div class="arch-diagram">
+              <div class="arch-scenario">
+                <div class="arch-scenario-label bad">Before — Manual Ops</div>
+                <div class="arch-flow">
+                  <span class="arch-node users">Jira Ticket</span>
+                  <span class="arch-arrow overload">→ manual →</span>
+                  <span class="arch-node danger">Engineer Runs Script ⚠</span>
+                </div>
+              </div>
+              <div class="arch-scenario">
+                <div class="arch-scenario-label good">After — Windmill Orchestration</div>
+                <div class="arch-flow">
+                  <span class="arch-node users">Jira Ticket</span>
+                  <span class="arch-arrow">→</span>
+                  <span class="arch-node service">Windmill Flow</span>
+                  <span class="arch-arrow">→</span>
+                  <span class="arch-node safe">Helm / GitHub / DR</span>
+                </div>
+              </div>
+            </div>
+            <p class="visual-note">Jira ticket → Windmill flow → audited, repeatable execution</p>
           </div>
         </div>
 
@@ -573,6 +662,7 @@
             <span class="sg-tag hi">GCP</span>
             <span class="sg-tag hi">AWS</span>
             <span class="sg-tag">Tekton</span>
+            <span class="sg-tag">Windmill</span>
             <span class="sg-tag">Airflow</span>
             <span class="sg-tag">Docker</span>
           </div>
