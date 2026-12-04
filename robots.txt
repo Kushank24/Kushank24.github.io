@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kushank24.github.io/sitemap.xml
+Sitemap: https://kushank.work.gd/sitemap.xml
