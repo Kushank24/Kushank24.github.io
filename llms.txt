@@ -25,6 +25,6 @@ Languages: Python, Java, JavaScript, SQL, C++. Frameworks: FastAPI, Django, Next
 
 ## Links
 
-- Website: https://kushank24.github.io/
+- Website: https://kushank.work.gd/
 - GitHub: https://github.com/Kushank24
 - Research: https://www.researchgate.net/publication/351869777_Stock_Price_Prediction_using_Hidden_Markov_Models_and_understanding_the_nature_of_underlying_Hidden_States
