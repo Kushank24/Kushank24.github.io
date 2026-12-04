@@ -1,0 +1,30 @@
+# Kushank Maheshwari
+
+> Senior Software Engineer at Tekion, specialising in Platform Engineering, Cloud-Native CI/CD on Kubernetes, DevOps automation, and Full-Stack product development. Ex-Flipkart SDE-2. BITS Pilani graduate.
+
+Kushank Maheshwari is a Senior Software Engineer currently working at Tekion (Bangalore), building cloud-native CI/CD platforms and DevOps automation on Kubernetes. He previously worked as an SDE-2 at Flipkart on automated upgrade frameworks and event-driven RCA systems, and interned as a Summer Analyst at Goldman Sachs in Corporate Treasury.
+
+## Experience
+
+- **Tekion — Senior Software Engineer (Nov 2025 – Present):** Architected a scalable CI/CD platform on Tekton/AKS, replacing legacy Jenkins. Built standardised infrastructure blueprints with Facets for automated scaling. Rolled out Windmill as the internal DevOps workflow orchestrator — standardising Helm updates, GitHub repo/branch automations, service restarts and asset uploads, tied to Jira for one-click execution, and made the environment disaster-recovery ready.
+- **Flipkart — SDE-2 (Jan 2023 – Oct 2025):** Built an automated OS/JDK upgrade framework with CI/CD-integrated log analysis, boosting developer productivity by 30%. Architected an event-driven Root Cause Analysis (RCA) engine improving incident management efficiency by 15%.
+- **Goldman Sachs — Summer Analyst, Corporate Treasury (Jun 2022 – Aug 2022):** Modelled liability hedging strategies to optimise WACD; analysed bond datasets exceeding 10,000 daily entries.
+
+## Projects
+
+- **Manufacturing ERP & MRP System:** Full-stack ERP platform (Next.js, FastAPI, Supabase, PostgreSQL) digitising a manufacturing lifecycle — inventory, BOQ, work orders, analytics. Replaced disconnected Excel-sheet tracking with a single 360° real-time view enabling data-driven decisions.
+- **Scalable Tekton CI/CD Platform:** Production CI/CD platform on AKS from scratch, solving a kube-api-server scalability flaw in the default Tekton Dashboard by building a custom dashboard backed by Tekton Results, decoupling control-plane load from user concurrency.
+- **Windmill DevOps Automation:** Internal workflow orchestrator used to codify DevOps best practices — Helm service updates, GitHub automations, service restarts, asset uploads — wired to Jira tickets for auditable, one-click execution, plus disaster-recovery script onboarding.
+- **Stock Market Dashboard:** React-based trading-terminal-style UI with real-time charts, MTD charge breakdowns, realized/unrealized P&L, and portfolio analytics.
+- **Open Source:** Contributed an automated Java migration recipe (queryForLong → queryForObject) to the OpenRewrite Spring Framework 6 composite.
+- **Research:** Published research on stock price prediction using Hidden Markov Models.
+
+## Skills
+
+Languages: Python, Java, JavaScript, SQL, C++. Frameworks: FastAPI, Django, Next.js, React, Langgraph. Infrastructure: Kubernetes, GCP, AWS, Tekton, Windmill, Airflow, Docker. Architecture: Microservices, Event-Driven Architecture, CI/CD, REST APIs.
+
+## Links
+
+- Website: https://kushank24.github.io/
+- GitHub: https://github.com/Kushank24
+- Research: https://www.researchgate.net/publication/351869777_Stock_Price_Prediction_using_Hidden_Markov_Models_and_understanding_the_nature_of_underlying_Hidden_States
